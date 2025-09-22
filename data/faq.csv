@@ -1,0 +1,4 @@
+faq_id,category,question,answer
+1,Authentication,How do I reset my password?,"You can reset your password by clicking on the 'Forgot Password' option on the login page and following the email link."
+2,Authentication,I can't log in because my password is incorrect.,"If your password is incorrect, please use the 'Forgot Password' option to create a new password. If you do not receive the reset email, check your spam folder or contact HR."
+3,Leave,How can I check my leave balance?,"You can check your leave balance in the HR portal under 'Leave > Leave Balance'. If you can't access the portal, contact HR for assistance."
