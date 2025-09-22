@@ -34,7 +34,7 @@ AI-Ticket-Classifier/
 
 1. Clone the repository:
 ```bash
-git clone <repo_url>
+git clone https://github.com/Yashkashte5/AI-Ticket-Classifier
 cd AI-Ticket-Classifier
 ```
 
